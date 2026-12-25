@@ -1,26 +1,26 @@
 {
-  "generated_at_utc": "2026-12-25T00:27:16.520517+00:00",
+  "generated_at_utc": "2026-12-25T06:40:07.572003+00:00",
   "source": "NASA GPM IMERG Early Run",
   "update_mode": "incremental",
   "cadence": "30-minute",
   "locations": {
     "Rangpo": {
-      "rainfall_1h_mm": 0.2,
-      "rainfall_24h_mm": 10.1,
-      "rainfall_72h_mm": 30.2,
-      "rainfall_7d_mm": 70.1,
-      "latest_rainfall_mm": 0.1,
-      "latest_observation_utc": "2026-12-25T00:00:00+00:00",
-      "records": 6079
+      "rainfall_1h_mm": 0.4,
+      "rainfall_24h_mm": 9.9,
+      "rainfall_72h_mm": 29.8,
+      "rainfall_7d_mm": 70.5,
+      "latest_rainfall_mm": 0.2,
+      "latest_observation_utc": "2026-12-25T06:30:00+00:00",
+      "records": 6092
     },
     "Singtam": {
-      "rainfall_1h_mm": 0.2,
-      "rainfall_24h_mm": 10.6,
-      "rainfall_72h_mm": 30.8,
-      "rainfall_7d_mm": 70.2,
-      "latest_rainfall_mm": 0.1,
-      "latest_observation_utc": "2026-12-25T00:00:00+00:00",
-      "records": 6079
+      "rainfall_1h_mm": 0.6,
+      "rainfall_24h_mm": 10.2,
+      "rainfall_72h_mm": 30.2,
+      "rainfall_7d_mm": 71.3,
+      "latest_rainfall_mm": 0.3,
+      "latest_observation_utc": "2026-12-25T06:30:00+00:00",
+      "records": 6092
     }
   }
 }
